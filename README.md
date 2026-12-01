@@ -1,52 +1,15 @@
-# <font color = 'darkred'>**CodeMapping 轉換為Tableau語法**</font>
-
-    CASE [Busins Code]
-
-        WHEN '010100' THEN '農林漁牧業'
-        WHEN '010200' THEN '礦業及土石採取業'
-        WHEN '010300' THEN '製造業'
-        WHEN '010400' THEN '電力及燃氣供應業'
-        WHEN '015100' THEN '用水供應及污染整治業'
-        WHEN '010500' THEN '營造業'
-        WHEN '010600' THEN '批發及零售業'
-        WHEN '010800' THEN '運輸及倉儲業'
-        WHEN '010700' THEN '住宿及餐飲業'
-        WHEN '015200' THEN '資訊及通訊傳播業'
-        WHEN '010900' THEN '金融及保險業'
-        WHEN '011000' THEN '不動產業'
-        WHEN '011100' THEN '其他服務業'
-        
-        WHEN '020100' THEN '農林漁牧業'
-        WHEN '020200' THEN '礦業及土石採取業'
-        WHEN '020300' THEN '製造業'
-        WHEN '020400' THEN '電力及燃氣供應業'
-        WHEN '025100' THEN '用水供應及污染整治業'
-        WHEN '020500' THEN '營造業'
-        WHEN '020600' THEN '批發及零售業'
-        WHEN '020800' THEN '運輸及倉儲業'
-        WHEN '020700' THEN '住宿及餐飲業'
-        WHEN '025200' THEN '資訊及通訊傳播業'
-        WHEN '020900' THEN '金融及保險業'
-        WHEN '021000' THEN '不動產業'
-        WHEN '021100' THEN '其他服務業'   
-        
-        WHEN '030100' THEN '中央政府'
-        WHEN '030200' THEN '地方政府'
-        WHEN '040000' THEN '(四)社會保險及退休基金'
-        WHEN '050000' THEN '(五)非營利團體'
-        WHEN '060000' THEN '(六)私人'
-    
-        WHEN '070900' THEN '本國銀行'
-        WHEN '070200' THEN '外國及大陸銀行在台分行' 
-        WHEN '070400' THEN '信用合作社'
-        WHEN '070500' THEN '農漁會信用部'
-        WHEN '070600' THEN '郵政儲匯處（不含壽險處）' 
-        WHEN '070800' THEN '6.人壽保險公司（含郵政壽險處）'
-        WHEN '080000' THEN '(八)產物保險公司'
-        WHEN '090000' THEN '(九)票券金融公司'
-        WHEN '100000' THEN '(十)證券金融公司'
-        WHEN '110000' THEN '(十一)再保險公司'
-        WHEN '120000' THEN '(十二)存款保險公司'
-        WHEN '130100' THEN '國外金融機構'
-        WHEN '130200' THEN '國外非金融機構'
-    END 
+code/
+│
+├── 開始特徵工程.py
+│
+└── packages/
+    └── bok-hawkeye-lib/
+        └── src/
+            └── bok_hawkeye_lib/
+                └── core/
+                    └── feature_engineering/
+                        ├── feature_engineering.py
+                        ├── Time_bucket.py       ← 新增
+                        ├── Flow.py
+                        ├── Session.py
+                        └── ...
